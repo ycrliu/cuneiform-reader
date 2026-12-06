@@ -1,0 +1,1312 @@
+{
+ "Anunnakkū I": {
+  "gloss": "(the) gods",
+  "lemma": "Anunnakkū",
+  "pos": ""
+ },
+ "Aṣušu-namir I": {
+  "gloss": "Aṣušu-namir",
+  "lemma": "Aṣušu-namir",
+  "pos": ""
+ },
+ "Belili I": {
+  "gloss": "Belili",
+  "lemma": "Belili",
+  "pos": ""
+ },
+ "Dumuzi I": {
+  "gloss": "Dumuzi",
+  "lemma": "Dumuzi",
+  "pos": ""
+ },
+ "Ea I": {
+  "gloss": "Ea",
+  "lemma": "Ea",
+  "pos": ""
+ },
+ "Egalgina I": {
+  "gloss": "Egalgina",
+  "lemma": "Egalgina",
+  "pos": ""
+ },
+ "Ereškigal I": {
+  "gloss": "Ereškigal",
+  "lemma": "Ereškigal",
+  "pos": ""
+ },
+ "Ištar I": {
+  "gloss": "Ištar",
+  "lemma": "Ištar",
+  "pos": ""
+ },
+ "Kurnugi I": {
+  "gloss": "The Underworld",
+  "lemma": "Kurnugi",
+  "pos": ""
+ },
+ "Kute I": {
+  "gloss": "Cutha",
+  "lemma": "Kute",
+  "pos": ""
+ },
+ "Namtar I": {
+  "gloss": "Namtar",
+  "lemma": "Namtar",
+  "pos": ""
+ },
+ "Papsukkal I": {
+  "gloss": "Papsukkal",
+  "lemma": "Papsukkal",
+  "pos": ""
+ },
+ "Sîn I": {
+  "gloss": "the moon(-god)",
+  "lemma": "Sîn",
+  "pos": ""
+ },
+ "abnu I": {
+  "gloss": "stone",
+  "lemma": "abnu",
+  "pos": ""
+ },
+ "abu I": {
+  "gloss": "father",
+  "lemma": "abu",
+  "pos": ""
+ },
+ "agappu I": {
+  "gloss": "wing",
+  "lemma": "agappu",
+  "pos": ""
+ },
+ "agû I": {
+  "gloss": "tiara",
+  "lemma": "agû",
+  "pos": ""
+ },
+ "ahu I": {
+  "gloss": "brother",
+  "lemma": "ahu",
+  "pos": ""
+ },
+ "ahu II": {
+  "gloss": "arm",
+  "lemma": "ahu",
+  "pos": ""
+ },
+ "ahātu I": {
+  "gloss": "sister",
+  "lemma": "ahātu",
+  "pos": ""
+ },
+ "ahītu I": {
+  "gloss": "side",
+  "lemma": "ahītu",
+  "pos": ""
+ },
+ "ai I": {
+  "gloss": "not",
+  "lemma": "ai",
+  "pos": "J, MOD"
+ },
+ "akalu I": {
+  "gloss": "bread",
+  "lemma": "akalu",
+  "pos": ""
+ },
+ "akālu I": {
+  "gloss": "eat",
+  "lemma": "akālu",
+  "pos": "V"
+ },
+ "alaktu I": {
+  "gloss": "way",
+  "lemma": "alaktu",
+  "pos": ""
+ },
+ "alpu I": {
+  "gloss": "bull",
+  "lemma": "alpu",
+  "pos": ""
+ },
+ "alādu I": {
+  "gloss": "give birth (to)",
+  "lemma": "alādu",
+  "pos": "V"
+ },
+ "alāku I": {
+  "gloss": "go",
+  "lemma": "alāku",
+  "pos": "V"
+ },
+ "ammīni I": {
+  "gloss": "why?",
+  "lemma": "ammīni",
+  "pos": ""
+ },
+ "amāru I": {
+  "gloss": "see",
+  "lemma": "amāru",
+  "pos": "V"
+ },
+ "ana I": {
+  "gloss": "to",
+  "lemma": "ana",
+  "pos": "PRP"
+ },
+ "anhu I": {
+  "gloss": "tired",
+  "lemma": "anhu",
+  "pos": ""
+ },
+ "annû I": {
+  "gloss": "this",
+  "lemma": "annû",
+  "pos": "DP"
+ },
+ "anāku I": {
+  "gloss": "I",
+  "lemma": "anāku",
+  "pos": "IP"
+ },
+ "anṣabtu I": {
+  "gloss": "ring",
+  "lemma": "anṣabtu",
+  "pos": ""
+ },
+ "appu I": {
+  "gloss": "nose",
+  "lemma": "appu",
+  "pos": ""
+ },
+ "ardatu I": {
+  "gloss": "girl",
+  "lemma": "ardatu",
+  "pos": ""
+ },
+ "arki I": {
+  "gloss": "after",
+  "lemma": "arki",
+  "pos": "PRP, SBJ"
+ },
+ "arû IV": {
+  "gloss": "be(come) pregnant",
+  "lemma": "arû",
+  "pos": "V"
+ },
+ "arāqu I": {
+  "gloss": "be(come) green-yellow",
+  "lemma": "arāqu",
+  "pos": "V"
+ },
+ "askuppu I": {
+  "gloss": "(threshold) slab",
+  "lemma": "askuppu",
+  "pos": ""
+ },
+ "assinnu I": {
+  "gloss": "(male cultic prostitute)",
+  "lemma": "assinnu",
+  "pos": ""
+ },
+ "atû II": {
+  "gloss": "gatekeeper",
+  "lemma": "atû",
+  "pos": ""
+ },
+ "atānu I": {
+  "gloss": "she-ass",
+  "lemma": "atānu",
+  "pos": ""
+ },
+ "awātu I": {
+  "gloss": "word",
+  "lemma": "awātu",
+  "pos": ""
+ },
+ "ayyaru I": {
+  "gloss": "flower",
+  "lemma": "ayyaru",
+  "pos": ""
+ },
+ "ašru III": {
+  "gloss": "place",
+  "lemma": "ašru",
+  "pos": "N, SBJ"
+ },
+ "ašābu I": {
+  "gloss": "sit (down)",
+  "lemma": "ašābu",
+  "pos": "V"
+ },
+ "aṣû I": {
+  "gloss": "go out",
+  "lemma": "aṣû",
+  "pos": "V"
+ },
+ "bakkā'u I": {
+  "gloss": "wailer",
+  "lemma": "bakkā'u",
+  "pos": ""
+ },
+ "bakkītu I": {
+  "gloss": "wailing woman",
+  "lemma": "bakkītu",
+  "pos": ""
+ },
+ "bakû I": {
+  "gloss": "weep",
+  "lemma": "bakû",
+  "pos": "V"
+ },
+ "balāṭu I": {
+  "gloss": "life",
+  "lemma": "balāṭu",
+  "pos": ""
+ },
+ "balṭu I": {
+  "gloss": "living",
+  "lemma": "balṭu",
+  "pos": ""
+ },
+ "banû IV": {
+  "gloss": "create",
+  "lemma": "banû",
+  "pos": "V"
+ },
+ "birku I": {
+  "gloss": "knee",
+  "lemma": "birku",
+  "pos": ""
+ },
+ "bubūtu I": {
+  "gloss": "hunger",
+  "lemma": "bubūtu",
+  "pos": ""
+ },
+ "bābu I": {
+  "gloss": "gate",
+  "lemma": "bābu",
+  "pos": ""
+ },
+ "bānû I": {
+  "gloss": "creator",
+  "lemma": "bānû",
+  "pos": ""
+ },
+ "bāštu I": {
+  "gloss": "dignity?",
+  "lemma": "bāštu",
+  "pos": ""
+ },
+ "bēltu I": {
+  "gloss": "lady",
+  "lemma": "bēltu",
+  "pos": ""
+ },
+ "bīnu II": {
+  "gloss": "tamarisk",
+  "lemma": "bīnu",
+  "pos": ""
+ },
+ "bītu I": {
+  "gloss": "house",
+  "lemma": "bītu",
+  "pos": ""
+ },
+ "būrtu II": {
+  "gloss": "cow",
+  "lemma": "būrtu",
+  "pos": ""
+ },
+ "daltu I": {
+  "gloss": "door",
+  "lemma": "daltu",
+  "pos": ""
+ },
+ "dalāhu I": {
+  "gloss": "disturb",
+  "lemma": "dalāhu",
+  "pos": "V"
+ },
+ "dimtu II": {
+  "gloss": "tear",
+  "lemma": "dimtu",
+  "pos": ""
+ },
+ "dūru I": {
+  "gloss": "(city) wall",
+  "lemma": "dūru",
+  "pos": ""
+ },
+ "eli I": {
+  "gloss": "on",
+  "lemma": "eli",
+  "pos": "PRP"
+ },
+ "ellu I": {
+  "gloss": "pure",
+  "lemma": "ellu",
+  "pos": ""
+ },
+ "elû III": {
+  "gloss": "go up",
+  "lemma": "elû",
+  "pos": "V"
+ },
+ "elēnu I": {
+  "gloss": "above",
+  "lemma": "elēnu",
+  "pos": ""
+ },
+ "emqu I": {
+  "gloss": "wise",
+  "lemma": "emqu",
+  "pos": ""
+ },
+ "eperu I": {
+  "gloss": "earth",
+  "lemma": "eperu",
+  "pos": ""
+ },
+ "epinnu I": {
+  "gloss": "(seed) plough",
+  "lemma": "epinnu",
+  "pos": ""
+ },
+ "epēšu II": {
+  "gloss": "do",
+  "lemma": "epēšu",
+  "pos": "V"
+ },
+ "erimmatu I": {
+  "gloss": "(egg-shaped) bead",
+  "lemma": "erimmatu",
+  "pos": ""
+ },
+ "erištu II": {
+  "gloss": "demand",
+  "lemma": "erištu",
+  "pos": ""
+ },
+ "erkallu I": {
+  "gloss": "underworld",
+  "lemma": "erkallu",
+  "pos": ""
+ },
+ "erēbu I": {
+  "gloss": "enter",
+  "lemma": "erēbu",
+  "pos": "V"
+ },
+ "erēšu II": {
+  "gloss": "request",
+  "lemma": "erēšu",
+  "pos": "V"
+ },
+ "erṣetu I": {
+  "gloss": "earth",
+  "lemma": "erṣetu",
+  "pos": ""
+ },
+ "ezēbu I": {
+  "gloss": "leave",
+  "lemma": "ezēbu",
+  "pos": "V"
+ },
+ "eṣēnu I": {
+  "gloss": "smell",
+  "lemma": "eṣēnu",
+  "pos": "V"
+ },
+ "eṭlu I": {
+  "gloss": "manly",
+  "lemma": "eṭlu",
+  "pos": ""
+ },
+ "eṭû I": {
+  "gloss": "dark",
+  "lemma": "eṭû",
+  "pos": ""
+ },
+ "eṭûtu I": {
+  "gloss": "darkness",
+  "lemma": "eṭûtu",
+  "pos": ""
+ },
+ "gabbu I": {
+  "gloss": "the totality",
+  "lemma": "gabbu",
+  "pos": ""
+ },
+ "gadādu I": {
+  "gloss": "separate off",
+  "lemma": "gadādu",
+  "pos": "V"
+ },
+ "gišrinnu I": {
+  "gloss": "scales",
+  "lemma": "gišrinnu",
+  "pos": ""
+ },
+ "habannatu I": {
+  "gloss": "(a container)",
+  "lemma": "habannatu",
+  "pos": ""
+ },
+ "habālu II": {
+  "gloss": "do wrong",
+  "lemma": "habālu",
+  "pos": "V"
+ },
+ "hadû III": {
+  "gloss": "be joyful",
+  "lemma": "hadû",
+  "pos": "V"
+ },
+ "halziqqu I": {
+  "gloss": "(a container)",
+  "lemma": "halziqqu",
+  "pos": ""
+ },
+ "hamšu I": {
+  "gloss": "fifth",
+  "lemma": "hamšu",
+  "pos": ""
+ },
+ "harrānu I": {
+  "gloss": "way",
+  "lemma": "harrānu",
+  "pos": ""
+ },
+ "hazīqatu I": {
+  "gloss": "(a headcloth)",
+  "lemma": "hazīqatu",
+  "pos": ""
+ },
+ "hurāṣu I": {
+  "gloss": "gold",
+  "lemma": "hurāṣu",
+  "pos": ""
+ },
+ "huššû I": {
+  "gloss": "red",
+  "lemma": "huššû",
+  "pos": ""
+ },
+ "hāwiru I": {
+  "gloss": "husband",
+  "lemma": "hāwiru",
+  "pos": ""
+ },
+ "hīrtu I": {
+  "gloss": "(equal ranking) wife",
+  "lemma": "hīrtu",
+  "pos": ""
+ },
+ "ikkillu I": {
+  "gloss": "lamentation",
+  "lemma": "ikkillu",
+  "pos": ""
+ },
+ "ilu I": {
+  "gloss": "god",
+  "lemma": "ilu",
+  "pos": ""
+ },
+ "imēru I": {
+  "gloss": "donkey",
+  "lemma": "imēru",
+  "pos": ""
+ },
+ "ina I": {
+  "gloss": "in",
+  "lemma": "ina",
+  "pos": "PRP"
+ },
+ "ipṭiru I": {
+  "gloss": "ransom (money)",
+  "lemma": "ipṭiru",
+  "pos": ""
+ },
+ "irtu I": {
+  "gloss": "breast",
+  "lemma": "irtu",
+  "pos": ""
+ },
+ "itti I": {
+  "gloss": "with",
+  "lemma": "itti",
+  "pos": "PRP"
+ },
+ "izru I": {
+  "gloss": "curse",
+  "lemma": "izru",
+  "pos": ""
+ },
+ "izuzzu I": {
+  "gloss": "stand",
+  "lemma": "izuzzu",
+  "pos": "V"
+ },
+ "ištu I": {
+  "gloss": "from",
+  "lemma": "ištu",
+  "pos": "PRP, SBJ"
+ },
+ "ištēn I": {
+  "gloss": "one",
+  "lemma": "ištēn",
+  "pos": ""
+ },
+ "iṣṣūru I": {
+  "gloss": "bird",
+  "lemma": "iṣṣūru",
+  "pos": ""
+ },
+ "kabattu I": {
+  "gloss": "liver",
+  "lemma": "kabattu",
+  "pos": ""
+ },
+ "karru II": {
+  "gloss": "knob",
+  "lemma": "karru",
+  "pos": ""
+ },
+ "karru III": {
+  "gloss": "(a mourning garment)",
+  "lemma": "karru",
+  "pos": ""
+ },
+ "kašādu I": {
+  "gloss": "reach",
+  "lemma": "kašādu",
+  "pos": "V"
+ },
+ "keppû I": {
+  "gloss": "skipping rope",
+  "lemma": "keppû",
+  "pos": ""
+ },
+ "kišādu I": {
+  "gloss": "neck",
+  "lemma": "kišādu",
+  "pos": ""
+ },
+ "kummu I": {
+  "gloss": "cella",
+  "lemma": "kummu",
+  "pos": ""
+ },
+ "kuninu I": {
+  "gloss": "drinking-straw",
+  "lemma": "kuninu",
+  "pos": ""
+ },
+ "kussû I": {
+  "gloss": "chair",
+  "lemma": "kussû",
+  "pos": ""
+ },
+ "kīam I": {
+  "gloss": "so",
+  "lemma": "kīam",
+  "pos": ""
+ },
+ "kīma I": {
+  "gloss": "like",
+  "lemma": "kīma",
+  "pos": "PRP, SBJ"
+ },
+ "labāšu I": {
+  "gloss": "clothe oneself",
+  "lemma": "labāšu",
+  "pos": "V"
+ },
+ "labīru I": {
+  "gloss": "old",
+  "lemma": "labīru",
+  "pos": ""
+ },
+ "lakû I": {
+  "gloss": "weak",
+  "lemma": "lakû",
+  "pos": ""
+ },
+ "leqû II": {
+  "gloss": "take",
+  "lemma": "leqû",
+  "pos": "V"
+ },
+ "libbu I": {
+  "gloss": "inner body",
+  "lemma": "libbu",
+  "pos": ""
+ },
+ "lā I": {
+  "gloss": "not",
+  "lemma": "lā",
+  "pos": "MOD"
+ },
+ "lētu I": {
+  "gloss": "cheek",
+  "lemma": "lētu",
+  "pos": ""
+ },
+ "lū I": {
+  "gloss": "let it be",
+  "lemma": "lū",
+  "pos": ""
+ },
+ "mahru II": {
+  "gloss": "front",
+  "lemma": "mahru",
+  "pos": ""
+ },
+ "mahāṣu I": {
+  "gloss": "beat",
+  "lemma": "mahāṣu",
+  "pos": "V"
+ },
+ "malû II": {
+  "gloss": "matted",
+  "lemma": "malû",
+  "pos": ""
+ },
+ "malû IV": {
+  "gloss": "be(come) full",
+  "lemma": "malû",
+  "pos": "V"
+ },
+ "malāku II": {
+  "gloss": "discuss",
+  "lemma": "malāku",
+  "pos": "V"
+ },
+ "malīlu I": {
+  "gloss": "pipe",
+  "lemma": "malīlu",
+  "pos": ""
+ },
+ "mazzāzu I": {
+  "gloss": "position",
+  "lemma": "mazzāzu",
+  "pos": ""
+ },
+ "maštītu I": {
+  "gloss": "(allowance of) drink",
+  "lemma": "maštītu",
+  "pos": ""
+ },
+ "mašû II": {
+  "gloss": "forget",
+  "lemma": "mašû",
+  "pos": "V"
+ },
+ "mukillu I": {
+  "gloss": "holder",
+  "lemma": "mukillu",
+  "pos": ""
+ },
+ "murṣu I": {
+  "gloss": "illness",
+  "lemma": "murṣu",
+  "pos": ""
+ },
+ "mâdu I": {
+  "gloss": "be(come) many",
+  "lemma": "mâdu",
+  "pos": "V"
+ },
+ "mû I": {
+  "gloss": "water",
+  "lemma": "mû",
+  "pos": ""
+ },
+ "mārtu I": {
+  "gloss": "daughter",
+  "lemma": "mārtu",
+  "pos": ""
+ },
+ "mīnu I": {
+  "gloss": "what?",
+  "lemma": "mīnu",
+  "pos": "QP"
+ },
+ "mītu I": {
+  "gloss": "dead",
+  "lemma": "mītu",
+  "pos": ""
+ },
+ "mūšabu I": {
+  "gloss": "dwelling",
+  "lemma": "mūšabu",
+  "pos": ""
+ },
+ "nabalkutu II": {
+  "gloss": "cross over",
+  "lemma": "nabalkutu",
+  "pos": "V"
+ },
+ "nadû III": {
+  "gloss": "throw (down)",
+  "lemma": "nadû",
+  "pos": "V"
+ },
+ "nadānu II": {
+  "gloss": "give",
+  "lemma": "nadānu",
+  "pos": "V"
+ },
+ "napardû II": {
+  "gloss": "shine brightly",
+  "lemma": "napardû",
+  "pos": "V"
+ },
+ "napṭiru I": {
+  "gloss": "error for *ipṭiru* ?",
+  "lemma": "napṭiru",
+  "pos": ""
+ },
+ "nazāru I": {
+  "gloss": "revile",
+  "lemma": "nazāru",
+  "pos": "V"
+ },
+ "našû II": {
+  "gloss": "lift",
+  "lemma": "našû",
+  "pos": "V"
+ },
+ "našāku I": {
+  "gloss": "bite",
+  "lemma": "našāku",
+  "pos": "V"
+ },
+ "niksu I": {
+  "gloss": "cutting (off)",
+  "lemma": "niksu",
+  "pos": ""
+ },
+ "nâhu I": {
+  "gloss": "rest",
+  "lemma": "nâhu",
+  "pos": "V"
+ },
+ "nâlu I": {
+  "gloss": "lie down (to sleep)",
+  "lemma": "nâlu",
+  "pos": "V"
+ },
+ "nê'u I": {
+  "gloss": "turn back",
+  "lemma": "nê'u",
+  "pos": "V"
+ },
+ "nīšu II": {
+  "gloss": "(oath on the) life",
+  "lemma": "nīšu",
+  "pos": ""
+ },
+ "nūru I": {
+  "gloss": "light",
+  "lemma": "nūru",
+  "pos": ""
+ },
+ "parṣu I": {
+  "gloss": "office",
+  "lemma": "parṣu",
+  "pos": ""
+ },
+ "petû II": {
+  "gloss": "open",
+  "lemma": "petû",
+  "pos": "V"
+ },
+ "pû I": {
+  "gloss": "mouth",
+  "lemma": "pû",
+  "pos": ""
+ },
+ "pānu I": {
+  "gloss": "front",
+  "lemma": "pānu",
+  "pos": ""
+ },
+ "pēmu I": {
+  "gloss": "(upper) thigh",
+  "lemma": "pēmu",
+  "pos": ""
+ },
+ "qablu I": {
+  "gloss": "hips",
+  "lemma": "qablu",
+  "pos": ""
+ },
+ "qabû II": {
+  "gloss": "say",
+  "lemma": "qabû",
+  "pos": "V"
+ },
+ "qaqqadu I": {
+  "gloss": "head",
+  "lemma": "qaqqadu",
+  "pos": ""
+ },
+ "qaqqaru I": {
+  "gloss": "ground",
+  "lemma": "qaqqaru",
+  "pos": ""
+ },
+ "qerbiš II": {
+  "gloss": "inside",
+  "lemma": "qerbiš",
+  "pos": ""
+ },
+ "qu''û I": {
+  "gloss": "await",
+  "lemma": "qu''û",
+  "pos": "V"
+ },
+ "qutrēnu I": {
+  "gloss": "incense (offering)",
+  "lemma": "qutrēnu",
+  "pos": ""
+ },
+ "qātu I": {
+  "gloss": "hand",
+  "lemma": "qātu",
+  "pos": ""
+ },
+ "ra'ābu I": {
+  "gloss": "shake",
+  "lemma": "ra'ābu",
+  "pos": "V"
+ },
+ "rabû I": {
+  "gloss": "big",
+  "lemma": "rabû",
+  "pos": ""
+ },
+ "ramāku I": {
+  "gloss": "bathe",
+  "lemma": "ramāku",
+  "pos": "V"
+ },
+ "rebû I": {
+  "gloss": "fourth",
+  "lemma": "rebû",
+  "pos": ""
+ },
+ "riāšu I": {
+  "gloss": "rejoice",
+  "lemma": "riāšu",
+  "pos": "V"
+ },
+ "rēšu I": {
+  "gloss": "head",
+  "lemma": "rēšu",
+  "pos": ""
+ },
+ "salāhu I": {
+  "gloss": "sprinkle (with)",
+  "lemma": "salāhu",
+  "pos": "V"
+ },
+ "sebe I": {
+  "gloss": "seven",
+  "lemma": "sebe",
+  "pos": ""
+ },
+ "sebû I": {
+  "gloss": "seventh",
+  "lemma": "sebû",
+  "pos": ""
+ },
+ "sikkūru I": {
+  "gloss": "bar",
+  "lemma": "sikkūru",
+  "pos": ""
+ },
+ "sippu I": {
+  "gloss": "(door-)jamb",
+  "lemma": "sippu",
+  "pos": ""
+ },
+ "sāmtu I": {
+  "gloss": "redness",
+  "lemma": "sāmtu",
+  "pos": ""
+ },
+ "sūnu I": {
+  "gloss": "loin",
+  "lemma": "sūnu",
+  "pos": ""
+ },
+ "sūqu I": {
+  "gloss": "street",
+  "lemma": "sūqu",
+  "pos": ""
+ },
+ "tabāku I": {
+  "gloss": "pour (out)",
+  "lemma": "tabāku",
+  "pos": "V"
+ },
+ "tabālu I": {
+  "gloss": "take away",
+  "lemma": "tabālu",
+  "pos": "V"
+ },
+ "tallu I": {
+  "gloss": "dividing line?",
+  "lemma": "tallu",
+  "pos": ""
+ },
+ "tamû II": {
+  "gloss": "swear",
+  "lemma": "tamû",
+  "pos": "V"
+ },
+ "tayyāru I": {
+  "gloss": "returning",
+  "lemma": "tayyāru",
+  "pos": ""
+ },
+ "tudittu I": {
+  "gloss": "(a dress-pin) on woman's breast",
+  "lemma": "tudittu",
+  "pos": ""
+ },
+ "târu I": {
+  "gloss": "turn",
+  "lemma": "târu",
+  "pos": "V"
+ },
+ "u I": {
+  "gloss": "and",
+  "lemma": "u",
+  "pos": "CNJ"
+ },
+ "ubānu I": {
+  "gloss": "finger",
+  "lemma": "ubānu",
+  "pos": ""
+ },
+ "ul I": {
+  "gloss": "not",
+  "lemma": "ul",
+  "pos": "MOD"
+ },
+ "ullânu I": {
+  "gloss": "there",
+  "lemma": "ullânu",
+  "pos": ""
+ },
+ "uqnû I": {
+  "gloss": "lapis lazuli",
+  "lemma": "uqnû",
+  "pos": ""
+ },
+ "uznu I": {
+  "gloss": "ear",
+  "lemma": "uznu",
+  "pos": ""
+ },
+ "uṣṣû I": {
+  "gloss": "spread out",
+  "lemma": "uṣṣû",
+  "pos": "V"
+ },
+ "wabālu I": {
+  "gloss": "carry",
+  "lemma": "wabālu",
+  "pos": "V"
+ },
+ "warādu I": {
+  "gloss": "go down",
+  "lemma": "warādu",
+  "pos": "V"
+ },
+ "za'ānu I": {
+  "gloss": "be adorned",
+  "lemma": "za'ānu",
+  "pos": "V"
+ },
+ "zakāru I": {
+  "gloss": "speak",
+  "lemma": "zakāru",
+  "pos": "V"
+ },
+ "zikru I": {
+  "gloss": "utterance",
+  "lemma": "zikru",
+  "pos": ""
+ },
+ "zummû II": {
+  "gloss": "be deprived of",
+  "lemma": "zummû",
+  "pos": "V"
+ },
+ "zumru I": {
+  "gloss": "body",
+  "lemma": "zumru",
+  "pos": ""
+ },
+ "ālu I": {
+  "gloss": "village",
+  "lemma": "ālu",
+  "pos": ""
+ },
+ "ēdu I": {
+  "gloss": "single",
+  "lemma": "ēdu",
+  "pos": ""
+ },
+ "ēkallu I": {
+  "gloss": "palace",
+  "lemma": "ēkallu",
+  "pos": ""
+ },
+ "ēribu I": {
+  "gloss": "entering",
+  "lemma": "ēribu",
+  "pos": ""
+ },
+ "īnu I": {
+  "gloss": "eye",
+  "lemma": "īnu",
+  "pos": ""
+ },
+ "ša I": {
+  "gloss": "who(m)",
+  "lemma": "ša",
+  "pos": "REL, DET"
+ },
+ "šabāhu I": {
+  "gloss": "settle",
+  "lemma": "šabāhu",
+  "pos": "V"
+ },
+ "šahāṭu I": {
+  "gloss": "jump (on)",
+  "lemma": "šahāṭu",
+  "pos": "V"
+ },
+ "šahāṭu II": {
+  "gloss": "tear away",
+  "lemma": "šahāṭu",
+  "pos": "V"
+ },
+ "šakru I": {
+  "gloss": "drunk",
+  "lemma": "šakru",
+  "pos": ""
+ },
+ "šakānu I": {
+  "gloss": "put",
+  "lemma": "šakānu",
+  "pos": "V"
+ },
+ "šalšu I": {
+  "gloss": "third",
+  "lemma": "šalšu",
+  "pos": ""
+ },
+ "šamhatu I": {
+  "gloss": "prostitute",
+  "lemma": "šamhatu",
+  "pos": ""
+ },
+ "šamnu I": {
+  "gloss": "oil",
+  "lemma": "šamnu",
+  "pos": ""
+ },
+ "šanû I": {
+  "gloss": "second",
+  "lemma": "šanû",
+  "pos": ""
+ },
+ "šanû III": {
+  "gloss": "do twice",
+  "lemma": "šanû",
+  "pos": "V"
+ },
+ "šaptu I": {
+  "gloss": "lip",
+  "lemma": "šaptu",
+  "pos": ""
+ },
+ "šaqû II": {
+  "gloss": "be(come) high",
+  "lemma": "šaqû",
+  "pos": "V"
+ },
+ "šarratu I": {
+  "gloss": "queen",
+  "lemma": "šarratu",
+  "pos": ""
+ },
+ "šarru I": {
+  "gloss": "king",
+  "lemma": "šarru",
+  "pos": ""
+ },
+ "šassūru I": {
+  "gloss": "womb",
+  "lemma": "šassūru",
+  "pos": ""
+ },
+ "šatû II": {
+  "gloss": "drink",
+  "lemma": "šatû",
+  "pos": "V"
+ },
+ "šawiru I": {
+  "gloss": "ring",
+  "lemma": "šawiru",
+  "pos": ""
+ },
+ "šebēru I": {
+  "gloss": "break",
+  "lemma": "šebēru",
+  "pos": "V"
+ },
+ "šemû I": {
+  "gloss": "hear",
+  "lemma": "šemû",
+  "pos": "V"
+ },
+ "šerru I": {
+  "gloss": "(young) child",
+  "lemma": "šerru",
+  "pos": ""
+ },
+ "šeššu I": {
+  "gloss": "sixth",
+  "lemma": "šeššu",
+  "pos": ""
+ },
+ "šibbu I": {
+  "gloss": "belt",
+  "lemma": "šibbu",
+  "pos": ""
+ },
+ "šikaru I": {
+  "gloss": "beer",
+  "lemma": "šikaru",
+  "pos": ""
+ },
+ "šiāmu I": {
+  "gloss": "fix",
+  "lemma": "šiāmu",
+  "pos": "V"
+ },
+ "šube''û I": {
+  "gloss": "rush upon?",
+  "lemma": "šube''û",
+  "pos": "V"
+ },
+ "šubtu I": {
+  "gloss": "seat",
+  "lemma": "šubtu",
+  "pos": ""
+ },
+ "šuharratu I": {
+  "gloss": "deathly hush",
+  "lemma": "šuharratu",
+  "pos": ""
+ },
+ "šukkallu I": {
+  "gloss": "(a court official)",
+  "lemma": "šukkallu",
+  "pos": ""
+ },
+ "šukuttu I": {
+  "gloss": "adornment",
+  "lemma": "šukuttu",
+  "pos": ""
+ },
+ "šumma I": {
+  "gloss": "if",
+  "lemma": "šumma",
+  "pos": "MOD"
+ },
+ "šâša I": {
+  "gloss": "to her",
+  "lemma": "šâša",
+  "pos": ""
+ },
+ "šâši I": {
+  "gloss": "to her",
+  "lemma": "šâši",
+  "pos": ""
+ },
+ "šēpu I": {
+  "gloss": "foot",
+  "lemma": "šēpu",
+  "pos": ""
+ },
+ "šīmtu I": {
+  "gloss": "what is fixed",
+  "lemma": "šīmtu",
+  "pos": ""
+ },
+ "šūši I": {
+  "gloss": "sixty",
+  "lemma": "šūši",
+  "pos": ""
+ },
+ "ūmu I": {
+  "gloss": "day",
+  "lemma": "ūmu",
+  "pos": ""
+ },
+ "ṣalāmu I": {
+  "gloss": "be(come) black",
+  "lemma": "ṣalāmu",
+  "pos": "V"
+ },
+ "ṣamû I": {
+  "gloss": "thirsty",
+  "lemma": "ṣamû",
+  "pos": ""
+ },
+ "ṣehrūtu I": {
+  "gloss": "(time of) youth",
+  "lemma": "ṣehrūtu",
+  "pos": ""
+ },
+ "ṣillu I": {
+  "gloss": "shade",
+  "lemma": "ṣillu",
+  "pos": ""
+ },
+ "ṣiātu I": {
+  "gloss": "distant time",
+  "lemma": "ṣiātu",
+  "pos": ""
+ },
+ "ṣubātu I": {
+  "gloss": "textile",
+  "lemma": "ṣubātu",
+  "pos": ""
+ },
+ "ṭardu I": {
+  "gloss": "driven off",
+  "lemma": "ṭardu",
+  "pos": ""
+ },
+ "ṭābu I": {
+  "gloss": "good",
+  "lemma": "ṭābu",
+  "pos": ""
+ },
+ "ṭīdu I": {
+  "gloss": "clay",
+  "lemma": "ṭīdu",
+  "pos": ""
+ }
+}

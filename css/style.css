@@ -532,3 +532,13 @@ body.translit .tl { display: block; }
      directly after its last line instead (grid-row is set from JS). */
   body.stacked .en { grid-row: auto; }
 }
+
+/* Section label for a group of letters on the library page */
+.library-grid .group {
+  grid-column: 1 / -1;
+  margin: 1.6rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--muted);
+}

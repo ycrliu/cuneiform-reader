@@ -23,7 +23,12 @@ async function main() {
     return;
   }
   grid.innerHTML = '';
+  let group = null;
   for (const t of lib.texts) {
+    if ((t.group || null) !== group) {
+      group = t.group || null;
+      if (group) grid.appendChild(h('h3', 'group', group));
+    }
     const a = h('a', 'card');
     a.href = 'read.html?text=' + encodeURIComponent(t.slug);
     a.appendChild(h('div', 'card-cu', t.incipit || ''));

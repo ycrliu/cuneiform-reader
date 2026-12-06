@@ -189,7 +189,9 @@ function kv(pairs) {
 function signFlags(s) {
   const flags = [];
   if (s.det) flags.push('determinative (unpronounced classifier)');
-  if (s.dmg === 'r') flags.push('restored — broken on every manuscript, supplied by the editors');
+  if (s.dmg === 'r') flags.push(state.data.source.etcsl
+    ? 'restored — broken on every manuscript, supplied by the editors'
+    : 'broken away on the tablet, restored by the editors');
   if (s.dmg === 'd') flags.push('partly damaged on the tablet');
   if (s.ins) flags.push('omitted by the scribe, added by the editors');
   if (s.extra) flags.push('superfluous sign written by the scribe');
@@ -208,6 +210,7 @@ function wordSection(w) {
   const wd = h('div', 'insp-word');
   wd.appendChild(h('span', 'lemma', w.t));
   box.appendChild(wd);
+  if (w.norm) box.appendChild(h('div', 'insp-sub', w.norm));
   if (w.lemma || w.gloss) {
     const g = h('div', 'insp-gloss');
     g.appendChild(h('span', 'lemma', w.lemma));
@@ -233,6 +236,7 @@ function lineSection(ln) {
       box.appendChild(h('p', 'insp-note', 'Translation covers lines ' + a + '–' + b + '.'));
     }
   }
+  if (ln.norm) box.appendChild(h('p', 'insp-sub', ln.norm));
   (ln.notes || []).forEach((n) => box.appendChild(h('p', 'insp-note', n)));
   (ln.variants || []).forEach((v) => {
     const d = h('div', 'insp-var');
@@ -243,8 +247,11 @@ function lineSection(ln) {
     (v.notes || []).forEach((n) => d.appendChild(h('div', 'insp-note', n)));
     box.appendChild(d);
   });
-  const link = h('a', null, 'ETCSL line ' + ln.label + ' ↗');
-  link.href = state.data.source.transliteration + '&lineid=c' + state.data.source.etcsl.replace(/\./g, '') + '.' + ln.id;
+  const src = state.data.source;
+  const link = h('a', null, src.etcsl ? 'ETCSL line ' + ln.label + ' ↗' : 'Source edition ↗');
+  link.href = src.etcsl
+    ? src.transliteration + '&lineid=c' + src.etcsl.replace(/\./g, '') + '.' + ln.id
+    : src.url;
   link.target = '_blank';
   link.rel = 'noopener';
   const p = h('p', 'insp-note');
@@ -327,6 +334,14 @@ function renderSources(d) {
   const f = $('#sources');
   f.innerHTML = '';
   const p1 = h('p');
+  if (d.source.credit) {
+    d.source.credit.forEach((c) => {
+      if (typeof c === 'string') { p1.append(c); return; }
+      const a = h('a', null, c.text);
+      a.href = c.href; a.target = '_blank'; a.rel = 'noopener';
+      p1.append(a);
+    });
+  } else {
   p1.append('Sumerian text and translation: ');
   const a1 = h('a', null, 'ETCSL c.' + d.source.etcsl);
   a1.href = d.source.transliteration; a1.target = '_blank'; a1.rel = 'noopener';
@@ -337,6 +352,7 @@ function renderSources(d) {
     ? 'The paragraph translation was divided line by line without changing its wording. '
     : 'The translation is shown by ETCSL paragraph. ');
   p1.append('The Sumerian is ETCSL\'s composite text, reconstructed from many Old Babylonian manuscripts.');
+  }
   const p2 = h('p');
   p2.append('Sign readings and Unicode mapping: ');
   const a3 = h('a', null, 'ORACC Global Sign List');
@@ -499,7 +515,7 @@ async function main() {
   state.data = data;
   document.title = data.title + ' · Cuneiform Reader';
   $('#title').textContent = data.title;
-  $('#meta').textContent = 'ETCSL ' + data.source.etcsl + ' · ' + data.stats.lines + ' lines';
+  $('#meta').textContent = (data.source.label || 'ETCSL ' + data.source.etcsl) + ' · ' + data.stats.lines + ' lines';
   render(data);
   renderSources(data);
   wire();

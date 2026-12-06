@@ -90,6 +90,9 @@ class SignList:
             return n
         if n.upper() in self.signs:
             return n.upper()
+        for cand in ("|" + n + "|", "|" + n.upper() + "|"):
+            if cand in self.signs:
+                return cand
         return None
 
     def glyph(self, name):
@@ -271,8 +274,13 @@ class SignBuilder:
         """parts: [('t', text) | ('det', text) | ('q', '?')]; state: dict of bracket flags."""
         signs = []
         for kind, text in parts:
+            if kind == "t":
+                # "(source: x)" records what the tablet has where the editors corrected it
+                text = re.sub(r"\(source:[^)]*\)", "", text)
+                text = re.sub(r"\((X|…|\.\.\.)\)|\((X)|(X)\)", lambda m: next(g for g in m.groups() if g), text)
             if kind == "det":
-                signs.extend(self.piece_signs(text, state, det=True))
+                for piece in text.split("-"):
+                    signs.extend(self.piece_signs(piece, state, det=True))
             elif kind == "q":
                 if signs:
                     signs[-1]["q"] = text
@@ -405,6 +413,13 @@ def assemble_line(tokens, builder, stats):
             if kind == "word":
                 w = {"t": word_text(val["parts"]), "lemma": val["lemma"], "pos": val["pos"],
                      "gloss": val["gloss"], "signs": builder.word_signs(val["parts"], state)}
+                for sg in w["signs"]:
+                    # ETCSL sometimes writes a reading without its index (sed for sed₄); the lemma has it
+                    if sg["n"] is None and not sg.get("k") and re.fullmatch(re.escape(sg["v"]) + "[₀-₉]+", val["lemma"]):
+                        name = builder.resolve_value(val["lemma"])
+                        if name:
+                            builder.unresolved[sg["v"]] -= 1
+                            sg.update({"n": name, "u": builder.sl.glyph(name)})
                 if val["proper"]:
                     w["proper"] = True
                 words.append(w)
@@ -551,34 +566,39 @@ def parse_translation(path, num):
         tok.feed(body)
         tok.close()
         # Resolve {main} {(note) alt} groups: keep main in text, record alternatives.
-        text, variants = "", []
+        variants = []
         toks = tok.out
         flat = ""
         for kind, val in toks:
             flat += val if kind == "text" else "\x00" + val + "\x01"
-        # Split braces groups
-        pos = 0
-        pieces = re.split(r"(\{[^{}]*\})", flat)
-        groups = []
-        for pc in pieces:
-            if pc.startswith("{") and pc.endswith("}"):
-                inner = pc[1:-1]
+        # Resolve brace groups, which may nest: {main} {(ms. X has instead:) alternative}.
+        # A group led by a note saying "instead", "adds" or "omits" is a manuscript variant and
+        # is kept out of the running text; "(ms. X has:) {..}" or "{(ms. X has:) ..}" is the only
+        # surviving reading and stays in the text.
+        def resolve(s):
+            out, i, last_main = "", 0, None
+            while i < len(s):
+                if s[i] != "{":
+                    out += s[i]
+                    i += 1
+                    continue
+                depth, j = 1, i + 1
+                while j < len(s) and depth:
+                    depth += {"{": 1, "}": -1}.get(s[j], 0)
+                    j += 1
+                inner = s[i + 1:j - 1] if depth == 0 else s[i + 1:]
+                i = j
                 m = re.match(r"\s*\(?\x00(.*?)\x01\)?\s*(.*)$", inner, re.S)
-                if m:
-                    groups.append(("var", m.group(1).strip(), m.group(2).strip()))
+                if m and re.search(r"instead|adds?\b|omits?\b", m.group(1)):
+                    variants.append({"note": m.group(1).strip(), "replaces": last_main,
+                                     "text": re.sub(r"\x00.*?\x01", "", resolve(m.group(2))).strip()})
                 else:
-                    groups.append(("main", None, inner.strip()))
-            elif pc:
-                groups.append(("text", None, pc))
-        last_main = None
-        for kind, note, val in groups:
-            if kind == "text":
-                text += val
-            elif kind == "main":
-                text += val
-                last_main = val
-            else:
-                variants.append({"note": note, "replaces": last_main, "text": val})
+                    val = resolve(inner)
+                    out += val
+                    last_main = re.sub(r"\x00.*?\x01", "", val).strip()
+            return out
+
+        text = resolve(flat)
         notes = [n.strip() for n in re.findall(r"\x00(.*?)\x01", text)]
         text = re.sub(r"\x00.*?\x01", "", text)
         text = re.sub(r"\(\s*\)", "", text)  # parentheses that only held a note
@@ -670,6 +690,8 @@ def main():
     ap.add_argument("slug")
     ap.add_argument("num", help="ETCSL composition number, e.g. 1.4.3")
     ap.add_argument("--title")
+    ap.add_argument("--check", action="store_true",
+                    help="report alignment problems only; write nothing")
     args = ap.parse_args()
 
     warnings = []
@@ -682,6 +704,14 @@ def main():
     align_path = ROOT / f"data/alignments/{args.slug}.json"
     alignment = json.loads(align_path.read_text(encoding="utf-8")) if align_path.exists() else None
     chunks = build_chunks(lines, paras, alignment, warn)
+
+    if args.check:
+        fb = [c for c in chunks if c.get("fallback")]
+        print(f"{args.slug}: {len(lines)} lines, {len(chunks)} chunks, {len(fb)} paragraph fallbacks, "
+              f"{len(warnings)} warnings")
+        for w in warnings:
+            print("WARNING:", w)
+        return 1 if warnings or fb else 0
 
     nsigns = sum(len(w["signs"]) for ln in lines for w in ln["words"])
     nglyph = sum(1 for ln in lines for w in ln["words"] for s in w["signs"] if s["u"])
@@ -726,6 +756,7 @@ def main():
     print(f"{dest.relative_to(ROOT)}: {len(lines)} lines, {nsigns} signs, "
           f"{nglyph} with glyphs ({nglyph / max(nsigns, 1):.1%}), {len(builder.used)} distinct signs, "
           f"{len(chunks)} translation chunks")
+    builder.unresolved = +builder.unresolved
     if builder.unresolved:
         print("unresolved readings:", dict(builder.unresolved.most_common()))
     if stats["stray"]:
