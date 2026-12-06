@@ -14,7 +14,8 @@
   --det: #2f6b8f;
   --restored: #a0a0a0;
   --font-cu: 'Noto Sans Cuneiform', 'Segoe UI Historic', 'CuneiformComposite', 'Santakku', 'Assurbanipal', serif;
-  --font-text: 'Century Schoolbook', 'Noto Serif', Georgia, serif;
+  --font-text: 'Times New Roman', Times, 'Noto Serif', serif;
+  --font-head: 'Public Sans', 'Helvetica Neue', Arial, sans-serif;
   --cu-size: 26px;
   --reading-size: 0.78rem;
 }
@@ -33,49 +34,6 @@
   --hl-strong: rgba(224, 170, 80, 0.34);
   --det: #7fb6d8;
   --restored: #7d7265;
-}
-
-/* Century Schoolbook: the installed font when present, otherwise the bundled
-   TeX Gyre Schola (a free Century Schoolbook design, GUST Font License). */
-@font-face {
-  font-family: 'Century Schoolbook';
-  font-display: swap;
-  /* leave subscript digits (U+2080-209F) to a fallback font: Schoolbook draws them full size */
-  unicode-range: U+0000-207F, U+20A0-10FFFF;
-  font-style: normal;
-  font-weight: 400;
-  src: local('Century Schoolbook'), local('CenturySchoolbook'), local('New Century Schoolbook'),
-       url('../fonts/texgyreschola-regular.otf') format('opentype');
-}
-@font-face {
-  font-family: 'Century Schoolbook';
-  font-display: swap;
-  /* leave subscript digits (U+2080-209F) to a fallback font: Schoolbook draws them full size */
-  unicode-range: U+0000-207F, U+20A0-10FFFF;
-  font-style: normal;
-  font-weight: 700;
-  src: local('Century Schoolbook Bold'), local('CenturySchoolbook-Bold'),
-       url('../fonts/texgyreschola-bold.otf') format('opentype');
-}
-@font-face {
-  font-family: 'Century Schoolbook';
-  font-display: swap;
-  /* leave subscript digits (U+2080-209F) to a fallback font: Schoolbook draws them full size */
-  unicode-range: U+0000-207F, U+20A0-10FFFF;
-  font-style: italic;
-  font-weight: 400;
-  src: local('Century Schoolbook Italic'), local('CenturySchoolbook-Italic'),
-       url('../fonts/texgyreschola-italic.otf') format('opentype');
-}
-@font-face {
-  font-family: 'Century Schoolbook';
-  font-display: swap;
-  /* leave subscript digits (U+2080-209F) to a fallback font: Schoolbook draws them full size */
-  unicode-range: U+0000-207F, U+20A0-10FFFF;
-  font-style: italic;
-  font-weight: 700;
-  src: local('Century Schoolbook Bold Italic'), local('CenturySchoolbook-BoldItalic'),
-       url('../fonts/texgyreschola-bolditalic.otf') format('opentype');
 }
 
 * { box-sizing: border-box; }
@@ -106,7 +64,7 @@ a:hover { text-decoration: underline; }
 }
 
 .site-header h1 {
-  font-weight: 700;
+  font-weight: 100;
   font-size: 2rem;
   letter-spacing: 0.01em;
   margin: 0 0 0.25rem;
@@ -155,7 +113,7 @@ a:hover { text-decoration: underline; }
   overflow-wrap: anywhere;
 }
 
-.card h2 { font-size: 1.25rem; font-weight: 700; margin: 0 0 0.3rem; }
+.card h2 { font-size: 1.35rem; font-weight: 100; margin: 0 0 0.3rem; }
 .card-tr { color: var(--muted); font-size: 0.9rem; margin: 0 0 0.35rem; }
 .card-meta { color: var(--muted); font-size: 0.8rem; margin: 0; }
 
@@ -178,7 +136,7 @@ a:hover { text-decoration: underline; }
 }
 
 .bar .back { font-size: 0.9rem; white-space: nowrap; }
-.bar h1 { font-size: 1.1rem; font-weight: 700; margin: 0; }
+.bar h1 { font-size: 1.2rem; font-weight: 100; margin: 0; }
 .bar .meta { color: var(--muted); font-size: 0.8rem; }
 .bar .controls {
   margin-left: auto;
@@ -420,12 +378,12 @@ body.translit .tl { display: block; }
 }
 
 .inspector h3 {
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--muted);
   margin: 1.1rem 0 0.4rem;
-  font-weight: 700;
+  font-weight: 100;
 }
 .inspector h3:first-child { margin-top: 0; }
 
@@ -537,8 +495,10 @@ body.translit .tl { display: block; }
 .library-grid .group {
   grid-column: 1 / -1;
   margin: 1.6rem 0 0;
-  font-size: 0.95rem;
-  font-weight: 400;
-  font-style: italic;
+  font-size: 1.05rem;
+  font-weight: 100;
   color: var(--muted);
 }
+
+/* Headers: Public Sans at its lightest weight */
+h1, h2, h3 { font-family: var(--font-head); font-weight: 100; }
