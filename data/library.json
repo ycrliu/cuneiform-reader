@@ -10,7 +10,8 @@
       "lines": 270,
       "incipit": "𒊮𒂵𒉌 𒀀𒅆 𒅎𒋛 𒂔𒂠 𒁀𒊏𒌓𒁺",
       "incipit_translit": "šag₄-ga-ni er₂ im-si edin-še₃ ba-ra-e₃",
-      "incipit_translation": "His heart was full of tears as he went out into the countryside."
+      "incipit_translation": "His heart was full of tears as he went out into the countryside.",
+      "keywords": "Dumuzi Tammuz"
     },
     {
       "slug": "inanas-descent",
@@ -21,7 +22,8 @@
       "incipit_translit": "an gal-ta ki gal-še₃ ĝeštug₂-ga-ni na-an-/gub",
       "incipit_translation": "From the great heaven she set her mind on the great below.",
       "period": "c. 1800 BCE",
-      "language": "Sumerian"
+      "language": "Sumerian",
+      "keywords": "Inanna netherworld underworld"
     },
     {
       "slug": "exaltation-of-inana",
@@ -32,7 +34,8 @@
       "incipit_translit": "nin me šar₂-ra ud dalla e₃-a",
       "incipit_translation": "Lady of all the divine powers, resplendent light,",
       "period": "c. 1800 BCE",
-      "language": "Sumerian"
+      "language": "Sumerian",
+      "keywords": "Inanna Enheduanna nin-me-šara"
     },
     {
       "slug": "temple-hymns",
@@ -43,7 +46,8 @@
       "incipit_translit": "e₂-u₆-nir an ki-da mu₂-a",
       "incipit_translation": "O E-unir (House which is a ziqqurat), grown together with heaven and earth,",
       "period": "c. 1800 BCE",
-      "language": "Sumerian"
+      "language": "Sumerian",
+      "keywords": "Enheduanna"
     },
     {
       "slug": "eridu-genesis",
@@ -54,7 +58,8 @@
       "incipit_translit": "… im-ĝa₂-/ĝa₂ …",
       "incipit_translation": "…… sets up …….",
       "period": "c. 1600 BCE",
-      "language": "Sumerian"
+      "language": "Sumerian",
+      "keywords": "flood story Ziusudra"
     },
     {
       "slug": "sumerian-king-list",
@@ -65,7 +70,8 @@
       "incipit_translit": "nam]-lugal an-ta ed₃-de₃-a-ba",
       "incipit_translation": "After the kingship descended from heaven,",
       "period": "c. 1800 BCE",
-      "language": "Sumerian"
+      "language": "Sumerian",
+      "keywords": "SKL kings"
     },
     {
       "slug": "descent-of-ishtar",
@@ -76,7 +82,8 @@
       "incipit": "𒀀𒈾 𒆳𒉡𒄄𒀀 𒆕𒋡𒊑 𒆷 𒋫𒀀𒊑",
       "incipit_translit": "a-na KUR.NU.GI₄.A qaq-qa-ri la ta-a-ri",
       "incipit_translation": "To the netherworld, land of n[o return],",
-      "period": "c. 650 BCE"
+      "period": "c. 650 BCE",
+      "keywords": "Ishtar netherworld underworld"
     },
     {
       "slug": "sargon-birth-legend",
@@ -87,7 +94,8 @@
       "incipit": "𒈗𒄀𒈾 𒈗 𒆗𒉡 𒈗 𒀀𒂵𒉈𒆠 𒀀𒈾𒆪",
       "incipit_translit": "LUGAL-GI-NA LUGAL dan-nu LUGAL a-ga-de₃{ki} a-na-ku",
       "incipit_translation": "Sargon, the mighty king, the king of Agade, am I.",
-      "period": "c. 650 BCE"
+      "period": "c. 650 BCE",
+      "keywords": "Sargon of Akkad Agade"
     },
     {
       "slug": "ea-74",

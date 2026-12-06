@@ -504,3 +504,25 @@ body.translit .tl { display: block; }
 
 /* Headers: Public Sans at its lightest weight */
 h1, h2, h3 { font-family: var(--font-head); font-weight: 100; }
+
+/* Library search */
+.search-bar { max-width: 1100px; margin: 0 auto; padding: 0 1rem 1.6rem; }
+#search {
+  width: 100%;
+  max-width: 26rem;
+  font: inherit;
+  font-size: 1.05rem;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  padding: 0.35rem 0;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+#search:focus { border-bottom-color: var(--accent); }
+#search::placeholder { color: var(--muted); }
+table.lib[hidden], table.lib tr[hidden] { display: none; }
+.no-results { color: var(--muted); padding: 1rem 0; }
