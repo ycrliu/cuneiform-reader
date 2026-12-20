@@ -499,6 +499,163 @@ function scrollToHash() {
 }
 
 // ---------------------------------------------------------------------------
+// Minimap: the whole text drawn to scale down the right edge. Each line is a row of
+// dashes (one per word, paler where the tablet is broken); the shaded box is the part
+// on screen. Click or drag to move through the text.
+// ---------------------------------------------------------------------------
+
+function setupMinimap(data) {
+  const W = 76, LABEL_W = 30, PAD = 8;
+  const nav = h('nav', 'minimap');
+  nav.setAttribute('aria-hidden', 'true');
+  const canvas = h('canvas');
+  const view = h('div', 'mm-view');
+  const tip = h('div', 'mm-tip');
+  nav.append(canvas, view);
+  document.body.append(nav, tip);
+  const ctx = canvas.getContext('2d');
+  const bar = $('.bar');
+  const narrow = window.matchMedia('(max-width: 980px)');
+
+  // per line: word lengths in signs, and whether each word is wholly broken away
+  const shapes = data.lines.map((ln) => ln.words.map((w) => ({
+    n: Math.max(1, w.signs.length),
+    lost: w.signs.every((sg) => sg.dmg === 'r' || sg.k === 'gap' || sg.k === 'x'),
+  })));
+  const units = shapes.map((ws) => ws.reduce((a, w) => a + w.n + 0.7, -0.7));
+  const sorted = units.slice().sort((a, b) => a - b);
+  const maxUnits = Math.max(4, sorted[Math.floor(sorted.length * 0.95)] || 4);
+
+  let H = 0, docH = 1, tops = [], heights = [], on = false;
+
+  function measure() {
+    const top = bar.offsetHeight;
+    nav.style.top = top + 'px';
+    H = window.innerHeight - top;
+    docH = document.documentElement.scrollHeight;
+    on = !narrow.matches && docH > window.innerHeight * 1.3;
+    nav.hidden = !on;
+    document.body.classList.toggle('has-minimap', on);
+    if (!on) { tip.hidden = true; return; }
+    docH = document.documentElement.scrollHeight;   // the class above can change the layout
+    const y0 = window.scrollY;
+    const cells = grid.querySelectorAll('.cu');
+    tops = []; heights = [];
+    cells.forEach((c) => { const r = c.getBoundingClientRect(); tops.push(r.top + y0); heights.push(r.height); });
+    draw();
+    place();
+  }
+
+  function draw() {
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = W * dpr; canvas.height = H * dpr;
+    canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    const k = H / docH;
+    const x0 = LABEL_W + 6, room = W - x0 - PAD;
+    const n = tops.length;
+    const avg = n ? (tops[n - 1] + heights[n - 1] - tops[0]) * k / n : 0;
+    const step = [1, 2, 5, 10, 20, 25, 50, 100, 200].find((st) => st * avg >= 34) || 500;
+    ctx.font = '9px "Times New Roman", Times, serif';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    for (let i = 0; i < n; i++) {
+      const rowH = heights[i] * k;
+      const t = Math.max(1, Math.min(3, rowH * 0.45));
+      const y = Math.round((tops[i] * k + rowH * 0.55 - t / 2) * dpr) / dpr;
+      let x = x0;
+      const scale = room / Math.max(maxUnits, units[i]);
+      for (const w of shapes[i]) {
+        ctx.fillStyle = w.lost ? '#e6e6e6' : '#c2c2c2';
+        ctx.fillRect(x, y, Math.max(1, w.n * scale), t);
+        x += (w.n + 0.7) * scale;
+      }
+      if ((i + 1) % step === 0) {
+        ctx.fillStyle = '#a0a0a0';
+        ctx.fillText(data.lines[i].label, LABEL_W, y + t / 2);
+      }
+    }
+  }
+
+  function place() {
+    if (!on) return;
+    const k = H / docH;
+    const vh = Math.max(14, window.innerHeight * k);
+    const max = Math.max(1, docH - window.innerHeight);
+    view.style.height = vh + 'px';
+    view.style.transform = 'translateY(' + (window.scrollY / max) * (H - vh) + 'px)';
+  }
+
+  // pointer y (inside the minimap) -> index of the line drawn there
+  function lineAt(y) {
+    const docY = y / H * docH;
+    let lo = 0, hi = tops.length - 1;
+    while (lo < hi) {
+      const mid = (lo + hi + 1) >> 1;
+      if (tops[mid] <= docY) lo = mid; else hi = mid - 1;
+    }
+    return lo;
+  }
+
+  function showTip(y) {
+    if (!tops.length) return;
+    const ln = data.lines[lineAt(y)];
+    const chunk = data.chunks[state.chunkOfLine.get(ln.id)];
+    tip.textContent = '';
+    tip.append(h('b', null, ln.label), document.createTextNode(chunk ? chunk.text : ''));
+    tip.hidden = false;
+    const top = bar.offsetHeight + y;
+    tip.style.top = Math.max(bar.offsetHeight + 4, Math.min(window.innerHeight - 34, top - 14)) + 'px';
+  }
+
+  let grab = null;   // offset of the pointer inside the box while dragging
+  function scrollToPointer(y) {
+    const vh = view.offsetHeight;
+    const max = Math.max(1, docH - window.innerHeight);
+    const top = Math.max(0, Math.min(H - vh, y - grab));
+    window.scrollTo({ top: top / Math.max(1, H - vh) * max, behavior: 'instant' });
+  }
+  const localY = (e) => e.clientY - nav.getBoundingClientRect().top;
+
+  nav.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0) return;
+    e.preventDefault();
+    const y = localY(e);
+    const boxTop = view.getBoundingClientRect().top - nav.getBoundingClientRect().top;
+    const vh = view.offsetHeight;
+    grab = y >= boxTop && y <= boxTop + vh ? y - boxTop : vh / 2;
+    nav.setPointerCapture(e.pointerId);
+    nav.classList.add('dragging');
+    scrollToPointer(y);
+  });
+  nav.addEventListener('pointermove', (e) => {
+    const y = Math.max(0, Math.min(H - 1, localY(e)));
+    if (grab != null) scrollToPointer(y);
+    showTip(y);
+  });
+  const release = () => { grab = null; nav.classList.remove('dragging'); };
+  nav.addEventListener('pointerup', release);
+  nav.addEventListener('pointercancel', release);
+  nav.addEventListener('pointerleave', () => { if (grab == null) tip.hidden = true; });
+  nav.addEventListener('pointerup', (e) => { if (!nav.matches(':hover')) tip.hidden = true; });
+  nav.addEventListener('wheel', (e) => { window.scrollBy(0, e.deltaY); e.preventDefault(); }, { passive: false });
+
+  let queued = false;
+  const remeasure = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; measure(); });
+  };
+  window.addEventListener('scroll', place, { passive: true });
+  window.addEventListener('resize', remeasure);
+  new ResizeObserver(remeasure).observe(document.querySelector('.text-wrap'));
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(remeasure);
+  tip.hidden = true;
+  measure();
+}
+
+// ---------------------------------------------------------------------------
 
 async function main() {
   let data;
@@ -520,6 +677,7 @@ async function main() {
   renderSources(data);
   wire();
   showIdle();
+  setupMinimap(data);
   if (location.hash) scrollToHash();
 }
 

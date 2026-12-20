@@ -580,3 +580,55 @@ body.translit .tl { display: block; }
      directly after its last line instead (grid-row is set from JS). */
   body.stacked .en { grid-row: auto; }
 }
+
+/* ------------------------------------------------------------------ */
+/* Minimap                                                             */
+/* ------------------------------------------------------------------ */
+
+.minimap {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  width: 76px;
+  z-index: 15;
+  cursor: pointer;
+  user-select: none;
+  touch-action: none;
+  background: var(--bg);
+}
+.minimap[hidden] { display: none; }
+.minimap canvas { display: block; }
+.mm-view {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.055);
+  border-left: 2px solid var(--ink);
+  pointer-events: none;
+  transition: background 100ms;
+}
+.minimap:hover .mm-view { background: rgba(0, 0, 0, 0.09); }
+.minimap.dragging { cursor: grabbing; }
+.minimap.dragging .mm-view { background: var(--hl-strong); border-left-color: var(--accent); }
+
+.mm-tip {
+  position: fixed;
+  right: 84px;
+  z-index: 25;
+  max-width: 24rem;
+  padding: 0.25rem 0.6rem;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  border-radius: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+.mm-tip[hidden] { display: none; }
+.mm-tip b { font-weight: 400; opacity: 0.6; margin-right: 0.6rem; font-variant-numeric: tabular-nums; }
+
+body.has-minimap .layout, body.has-minimap .bar-in { padding-right: calc(76px + 1.5rem); }
