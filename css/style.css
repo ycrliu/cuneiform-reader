@@ -222,9 +222,7 @@ table.lib tr.group th {
 .bar .toggle:hover span { color: var(--ink); }
 .bar .toggle input:checked + span { color: var(--ink); border-bottom-color: var(--accent); }
 .bar .toggle input:focus-visible + span { outline: 1px solid var(--accent); outline-offset: 3px; }
-.bar .size { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-cu); line-height: 1; }
-.bar .size .sm { font-size: 0.7rem; }
-.bar .size .lg { font-size: 1.15rem; }
+.bar .size { display: inline-flex; align-items: center; gap: 0.6rem; }
 .bar .size input {
   -webkit-appearance: none;
   appearance: none;
