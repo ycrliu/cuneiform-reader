@@ -513,7 +513,7 @@ async function main() {
     return;
   }
   state.data = data;
-  document.title = data.title + ' · Cuneiform Reader';
+  document.title = data.title + ' · Texts';
   $('#title').textContent = data.title;
   $('#meta').textContent = (data.source.label || 'ETCSL ' + data.source.etcsl) + ' · ' + data.stats.lines + ' lines';
   render(data);

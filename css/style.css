@@ -72,11 +72,9 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 100; }
   gap: 2rem;
 }
 
-.site-header .kicker {
-  font-family: var(--font-cu);
-  font-size: 1.5rem;
+.site-header h1 {
+  font-size: 2rem;
   line-height: 1;
-  color: var(--accent);
   margin: 0;
 }
 
@@ -197,14 +195,15 @@ table.lib tr.group th {
 }
 
 .bar .back {
-  font-family: var(--font-cu);
+  font-family: var(--font-head);
+  font-weight: 100;
   font-size: 1.15rem;
-  line-height: 1;
-  color: var(--accent);
+  color: #9a9a9a;
   white-space: nowrap;
-  opacity: 0.85;
+  padding-right: 1.25rem;
+  border-right: 1px solid var(--line);
 }
-.bar .back:hover { opacity: 1; text-decoration: none; }
+.bar .back:hover { color: var(--ink); text-decoration: none; }
 .bar-title { display: flex; align-items: baseline; gap: 0.9rem; flex-wrap: wrap; min-width: 0; }
 .bar h1 { font-size: 1.15rem; font-weight: 100; margin: 0; }
 .bar .meta { color: #9a9a9a; font-size: 0.8rem; }
