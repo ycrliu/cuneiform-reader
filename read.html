@@ -15,15 +15,17 @@
 </head>
 <body class="reader">
 <header class="bar">
-  <a class="back" href="./">← Library</a>
-  <div>
-    <h1 id="title">…</h1>
-    <div class="meta" id="meta"></div>
-  </div>
-  <div class="controls">
-    <label title="Show the reading of every sign above it"><input type="checkbox" id="opt-readings"> Readings above signs</label>
-    <label title="Show the ETCSL transliteration under each line"><input type="checkbox" id="opt-translit"> Transliteration</label>
-    <label title="Cuneiform size">Size <input type="range" id="opt-size" min="20" max="52" step="1" value="26"></label>
+  <div class="bar-in">
+    <a class="back" href="./" aria-label="Library" title="Library">𒅴𒂠</a>
+    <div class="bar-title">
+      <h1 id="title">…</h1>
+      <div class="meta" id="meta"></div>
+    </div>
+    <div class="controls">
+      <label class="toggle" title="Show the reading of every sign above it"><input type="checkbox" id="opt-readings"><span>Readings</span></label>
+      <label class="toggle" title="Show the transliteration under each line"><input type="checkbox" id="opt-translit"><span>Transliteration</span></label>
+      <label class="size" title="Cuneiform size"><span class="sm">𒀭</span><input type="range" id="opt-size" min="18" max="48" step="1" value="24" aria-label="Cuneiform size"><span class="lg">𒀭</span></label>
+    </div>
   </div>
 </header>
 <div class="layout">

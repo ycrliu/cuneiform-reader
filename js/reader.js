@@ -434,7 +434,7 @@ function wire() {
   const size = $('#opt-size');
   readings.checked = !!prefs.readings;
   translit.checked = !!prefs.translit;
-  size.value = prefs.size || 26;
+  size.value = prefs.size || 24;
   applyPrefs();
   readings.addEventListener('change', applyPrefs);
   translit.addEventListener('change', applyPrefs);
