@@ -29,6 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_text import ROOT, SUB, SignList  # noqa: E402
+from source_info import atf_info, source_info  # noqa: E402
 
 UA = {"User-Agent": "Mozilla/5.0 (cuneiform-reader build script)"}
 SRC = ROOT / "data/sources"
@@ -711,7 +712,7 @@ def build_atf(args, signs):
     return {
         "title": args.title or path.stem, "language": "Akkadian",
         "source": {"kind": "atf", "label": args.label or path.stem, "url": m.group(0) if m else "",
-                   "credit": credit, "alignment": "per-line"},
+                   "credit": credit, "info": atf_info(atf), "alignment": "per-line"},
         "lines": lines, "chunks": chunks,
     }
 
@@ -746,6 +747,7 @@ def main():
     if args.check:
         return 0
 
+    out["source"]["info"] = source_info(out["source"])
     doc = {"slug": args.slug, "title": out["title"], "language": out["language"], "source": out["source"],
            "stats": {"lines": len(lines), "signs": nsigns, "signs_with_glyph": nglyph,
                      "distinct_signs": len(signs.used)},

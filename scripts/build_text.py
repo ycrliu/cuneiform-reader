@@ -732,6 +732,8 @@ def main():
         "paragraphs": paras,
         "chunks": chunks,
     }
+    from source_info import source_info
+    out["source"]["info"] = source_info(out["source"])
     dest = ROOT / f"data/texts/{args.slug}.json"
     dest.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 

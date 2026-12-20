@@ -333,32 +333,23 @@ function showIdle() {
 function renderSources(d) {
   const f = $('#sources');
   f.innerHTML = '';
-  const p1 = h('p');
-  if (d.source.credit) {
-    d.source.credit.forEach((c) => {
-      if (typeof c === 'string') { p1.append(c); return; }
+  const rows = (d.source.info || []).concat([
+    ['Sign list', [{ text: 'ORACC Global Sign List', href: 'https://oracc.museum.upenn.edu/osl/' }, ', CC BY-SA']],
+    ['Font', ['Noto Sans Cuneiform']],
+    ['Size', [d.stats.lines + ' lines · ' + d.stats.signs + ' signs · ' + d.stats.distinct_signs + ' distinct']],
+  ]);
+  const dl = h('dl');
+  rows.forEach(([label, segs]) => {
+    const dd = h('dd');
+    segs.forEach((c) => {
+      if (typeof c === 'string') { dd.append(c); return; }
       const a = h('a', null, c.text);
       a.href = c.href; a.target = '_blank'; a.rel = 'noopener';
-      p1.append(a);
+      dd.append(a);
     });
-  } else {
-  p1.append('Sumerian text and translation: ');
-  const a1 = h('a', null, 'ETCSL c.' + d.source.etcsl);
-  a1.href = d.source.transliteration; a1.target = '_blank'; a1.rel = 'noopener';
-  const a2 = h('a', null, 't.' + d.source.etcsl);
-  a2.href = d.source.translation; a2.target = '_blank'; a2.rel = 'noopener';
-  p1.append(a1, ' and ', a2, ', The Electronic Text Corpus of Sumerian Literature, University of Oxford (© ETCSL project, non-commercial use). ');
-  p1.append(d.source.alignment === 'per-line'
-    ? 'The paragraph translation was divided line by line without changing its wording. '
-    : 'The translation is shown by ETCSL paragraph. ');
-  p1.append('The Sumerian is ETCSL\'s composite text, reconstructed from many Old Babylonian manuscripts.');
-  }
-  const p2 = h('p');
-  p2.append('Sign readings and Unicode mapping: ');
-  const a3 = h('a', null, 'ORACC Global Sign List');
-  a3.href = 'https://oracc.museum.upenn.edu/osl/'; a3.target = '_blank'; a3.rel = 'noopener';
-  p2.append(a3, ' (CC BY-SA). Glyphs: Noto Sans Cuneiform. ', d.stats.lines + ' lines, ' + d.stats.signs + ' signs, ' + d.stats.distinct_signs + ' distinct signs.');
-  f.append(p1, p2);
+    dl.append(h('dt', null, label), dd);
+  });
+  f.append(dl);
 }
 
 // ---------------------------------------------------------------------------
